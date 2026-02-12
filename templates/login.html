@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block scripts %}
+    <script src="{% static 'login.js' %}" defer></script>
+{% endblock scripts %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6 text-center">
+        <div class="card-custom">
+            <h2 class="mb-4 fw-bold">Face ID Login</h2>
+            <p class="text-secondary mb-4">Iltimos, kameraga qarab turing</p>
+            
+            <div class="video-wrapper position-relative">
+                <video autoplay="true" id="video-element" class="mb-3"></video>
+                <div id="img-element" class="mb-3"></div>
+            </div>
+
+            <div class="d-grid gap-2 d-md-flex justify-content-md-center mt-4">
+                <button class="btn btn-primary btn-lg px-5" id="capture-btn">
+                    Tizimga kirish
+                </button>
+                <button class="btn btn-outline-secondary btn-lg" id="reload-btn">
+                    Qayta yuklash
+                </button>
+            </div>
+            
+            <div id="status-message" class="mt-3 small text-info"></div>
+        </div>
+    </div>
+</div>
+{% endblock content %}
